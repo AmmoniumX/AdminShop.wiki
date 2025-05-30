@@ -1,6 +1,6 @@
 You can add buy or sell offers as JSON recipes, either by creating your own datapack and adding new JSON recipes, or with KubeJS. KubeJS is the recommended approach for modpack developers.
 
-### Recipe Types
+# Recipe Types
 There are four different recipe types:
 - `adminshop:item_buying`
 - `adminshop:item_selling`
