@@ -1,4 +1,4 @@
-# Permits
+# Adding custom Permits
 Permits are special items that can be "redeemed" on the Shop, to unlock access to restricted recipes. These can be great if you want to "gatekeep" certain shop offers behind progression.
 
 Permits must be an item `adminshop:permit`, with a NBT value `{key:"something"}`. In this example, `something` is the "permit ID". Any shop buy/sell recipe with said permit ID will be unusable by default, and only after redeeming a permit with `{key:"something"}` will they become usable by the account.
