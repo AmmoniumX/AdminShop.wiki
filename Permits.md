@@ -11,7 +11,7 @@ Here is a simple example setup for adding a Permit with ID "gems" via KubeJS.
 Place this script inside `kubejs/server_scripts` to add a recipe for the permit:
 ```js
 ServerEvents.recipes(event => {
-    event.shaped(Item.of('adminshop:permit', "{key:\"diamonds\"}"),
+    event.shaped(Item.of('adminshop:permit', "{key:\"gems\"}"),
         [
             'AAA',
             'ABA',
@@ -27,6 +27,6 @@ ServerEvents.recipes(event => {
 Then, place this script inside `kubejs/client_scripts` to add the language entry:
 ```js
 ClientEvents.lang('en_us', event => {
-    event.add('adminshop.permit.diamonds', 'Rare Gems')
+    event.add('adminshop.permit.gems', 'Rare Gems')
 })
 ```
