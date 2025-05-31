@@ -1,6 +1,6 @@
 # KubeJS Helper Functions for AdminShop
 
-Here are some helper KubeJS functions to ease adding new recipes via KubeJS. For each of these functions, "permit" is optional.
+Here are some helper KubeJS functions to ease adding new recipes via KubeJS. For each of these functions, "permit" is optional. All these functions should be defined inside `ServerEvents.recipes`
 
 **Note:** AdminShop recipes can be ordered on the Shop menu by giving each recipe ID a numeric suffix (e.g `mymodpack:myrecipe_1` will be listed before `mymodpack:myrecipe_2`). These helper functions automatically add incremental numbers to ensure proper ordering.
 
