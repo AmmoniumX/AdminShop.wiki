@@ -8,10 +8,28 @@ These permits must have a language entry to be displayed inside GUIs. For exampl
 # Adding a Permit via KubeJS
 Here is a simple example setup for adding a Permit with ID "gems" via KubeJS.
 
-Place this script inside `kubejs/server_scripts` to add a recipe for the permit:
+Place this script inside `kubejs/server_scripts` to add a recipe for the permit, the exact version/syntax depends on the Minecraft version, as version 1.20.5 changed from using NBT tags to data components:
+
+**Before 1.20.5 (1.20.1, 1.19.4, 1.19.2):**
 ```js
 ServerEvents.recipes(event => {
     event.shaped(Item.of('adminshop:permit', "{key:\"gems\"}"),
+        [
+            'AAA',
+            'ABA',
+            'AAA'
+        ],{
+            A: 'minecraft:diamond',
+            B: 'minecraft:paper'
+        }
+    )
+})
+```
+
+**After 1.20.5 (1.21.1):**
+```js
+ServerEvents.recipes(event => {
+    event.shaped(Item.of('adminshop:permit[custom_data={key:"gems"}]'),
         [
             'AAA',
             'ABA',
